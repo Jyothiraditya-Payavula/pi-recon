@@ -47,15 +47,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </nav>
       </aside>
       <div className="flex flex-col">
-        <header className="h-14 border-b flex items-center px-4 gap-3 justify-between">
-          <input
-            placeholder="Search transactions, rules, or uploads..."
-            className="w-full max-w-xl h-9 rounded-md border bg-background px-3 text-sm"
-          />
-          <div className="flex items-center gap-2">
-            <ThemeToggle />
-          </div>
-        </header>
         <main className="flex-1">{children}</main>
       </div>
     </div>
